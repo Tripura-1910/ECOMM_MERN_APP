@@ -1,0 +1,20 @@
+.customShadow {
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.userTable {
+    @apply bg-white 
+}
+
+.userTable th{
+    @apply  text-base font-semibold text-center pb-2 border
+}
+
+.userTable td{
+    @apply border text-base text-center pt-3
+}
+
+.scrollbar-none::-webkit-scrollbar{
+    display: none;
+}
